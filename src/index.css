@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #42A7C3;
+  --color-orange: #FA8443;
+  --color-cText: #333333;
+  --color-card: #F0F0F0;
+
+  --font-roboto: "Roboto", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+.cardHover{
+  @apply hover:scale-110 hover:shadow-2xl
+}
+
+html {
+  scroll-behavior: smooth;
+}
